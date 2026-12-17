@@ -1,0 +1,6 @@
+{
+  "name": "MapaLeads — Extrator de Leads do Google Maps",
+  "description": "Ferramenta para buscar estabelecimentos no Google Maps com Playwright e salvar nome, telefone e endereço em banco SQLite.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
